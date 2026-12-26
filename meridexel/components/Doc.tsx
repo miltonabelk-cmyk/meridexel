@@ -1,0 +1,1 @@
+export default function Doc({title,children}:{title:string;children:React.ReactNode}){return <article className="prose2 mx-auto max-w-[70ch]"><h1 className="text-4xl font-black">{title}</h1>{children}</article>}

@@ -1,0 +1,7 @@
+import Doc from "@/components/Doc";
+import {meta} from "@/lib/posts";
+export const metadata=meta("Privacy Policy","Privacy Policy for Meridexel.","/privacy-policy");
+const email=process.env.NEXT_PUBLIC_CONTACT_EMAIL||"hello@meridexel.com";
+export default function Page(){return <Doc title="Privacy Policy">
+<p>Last updated 26 December 2026.</p><h2>What we collect</h2><p>Our hosting provider records technical data such as IP address, browser and pages visited. If you email us, we receive what you send and use it to reply. Calculator inputs stay in your browser. Your theme choice is saved in local storage.</p><h2>Cookies and advertising</h2><p>Third-party vendors, including Google, use cookies to serve ads based on your visits to this and other websites. Google’s advertising cookies let it and its partners show ads based on those visits. Other networks, such as Monetag and Adsterra, may also use cookies, web beacons and device identifiers.</p><p>You can turn off personalised ads at <a href="https://adssettings.google.com">Google Ads Settings</a> or <a href="https://www.aboutads.info">aboutads.info</a>, and block cookies in your browser. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from partner sites</a>.</p><h2>Your choices</h2><p>You may ask to see, correct or delete personal data you sent us. This site is not directed at children under 13.</p>
+<p>Contact: <a href={`mailto:${email}`}>{email}</a></p></Doc>}
